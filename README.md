@@ -1,21 +1,19 @@
-# Diet & Nutrition
+# Diet and Nutrition
 
-A Flutter nutrition companion for calorie tracking, meal discovery and progress analytics.
+A calorie tracker that works out a daily target from the user's details, then tracks meals against it.
 
-## Highlights
+## What it does
 
-- Personalized calorie and macro targets
-- Nutritionix-powered food search and meal suggestions
-- Meal-category tracking for breakfast, lunch, snacks and dinner
-- Progress charts and daily nutrition analytics
-- Local persistence with SharedPreferences
-- Reusable, responsive Flutter screens
+- Calculates the daily calorie target from age, height, weight, gender and activity level
+- Splits the target into protein, carbs and fat
+- Searches foods with the Nutritionix API
+- Logs meals by category and suggests meals
+- Shows progress with charts
+- Keeps data on the device
 
-## Tech stack
+## Run it
 
-Flutter, Dart, HTTP, Nutritionix API, FL Chart, Percent Indicator and SharedPreferences.
-
-## Run locally
+Get a free app ID and key from Nutritionix, then:
 
 ```bash
 flutter pub get
@@ -24,8 +22,15 @@ flutter run \
   --dart-define=NUTRITIONIX_APP_KEY=your_app_key
 ```
 
-API credentials are intentionally excluded from source control.
+The keys are passed at build time, so none are stored in this repository.
 
-## Project status
+## Built with
 
-Portfolio project demonstrating API integration, stateful nutrition workflows, data visualization and responsive Flutter UI.
+Flutter, Dart, Nutritionix API, fl_chart, percent_indicator, flutter_bloc, shared_preferences
+
+This is a learning project. Its numbers are estimates and not medical advice.
+
+
+## About me
+
+I'm Ashish Kumar, a Flutter developer. More work: [portfolio](https://ashish-kumar-flutter.vercel.app) | [GitHub profile](https://github.com/ashish-kumar108)
